@@ -1,0 +1,39 @@
+# MySQL data directory (auto-generated, can be large)
+db_data/
+db_data/*
+
+# phpMyAdmin session data
+phpmyadmin_data/
+phpmyadmin_data/*
+
+# macOS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Environment files (if you add any)
+.env
+.env.local
+
+# Temporary files
+*.tmp
+tmp/
+
+# Keep these files (don't ignore)
+!db_init/
+!www/
+!*.sql
+!*.php
+!*.md
